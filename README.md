@@ -15,8 +15,8 @@ systems that actually run in production.
 ## 🚀 What I Build
 
 I work at the intersection of **Generative AI**, **Cloud Engineering**, and 
-**real-world impact**. Not demos. Not university projects. Systems that run 
-in production for actual clients.
+**real-world impact**, building systems that run in production and solve 
+genuine problems for real clients.
 
 ### 🏛️ [Greek Municipality AI Assistant](https://github.com/teoiliadis/greek-municipality-ai-assistant)
 A cloud-native multi-agent RAG platform built on Azure for Greek municipalities. 
