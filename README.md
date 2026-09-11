@@ -1,6 +1,6 @@
 # Hi, I'm Theodoros 👋
 
-I'm a third-year Computer Science student at the University of Piraeus, 
+I'm a fourth-year Computer Science student at the University of Piraeus, 
 specializing in Software Engineering & Intelligent Systems. I build things 
 that actually matter to people, AI systems, cloud infrastructure, and tools 
 that solve real problems for real clients.
